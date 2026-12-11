@@ -1,0 +1,31 @@
+dependencies: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/SDKSettings.json \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/usr/include/Darwin.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/SRWebSocket.m \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Target\ Support\ Files/SocketRocket/SocketRocket-prefix.pch \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-5MH4FP721TN0JSVAIXQROS2BW.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/Security.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/CFNetwork.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/UIKit.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/SRWebSocket.h \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/ICU-CD05YR4VQGOQVSC5SRTDSLB23.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/usr/include/unicode.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Delegate/SRDelegateController.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/IOConsumer/SRIOConsumer.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/IOConsumer/SRIOConsumerPool.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Utilities/SRHash.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Utilities/SRURLUtilities.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Utilities/SRError.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/NSURLRequest+SRWebSocket.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/NSRunLoop+SRWebSocket.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Proxy/SRProxyConnect.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/SRSecurityPolicy.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Utilities/SRHTTPConnectMessage.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Utilities/SRRandom.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Utilities/SRLog.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Utilities/SRMutex.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/Utilities/SRSIMDHelpers.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/NSURLRequest+SRWebSocketPrivate.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/NSRunLoop+SRWebSocketPrivate.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/SocketRocket/SocketRocket/Internal/SRConstants.h

@@ -1,0 +1,21 @@
+moduledependenciestarget: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/SDKSettings.json \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/usr/include/Darwin.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdbool-60QS93F2ZY7VEZW7V7T6HK9GT.pcm \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stddef-4DX3ZWNJ8E8KE1NDJN6PXM92N.pcm \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_stdint-7XJ8TMNLYQBTEN2XPC7DWOD8Z.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/usr/include/DarwinFoundation1.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreFoundation-1AKKEW45PBEU8AO9SL8411V7D.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/usr/include/ObjectiveC.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/System/Library/Frameworks/CoreFoundation.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-AEHCKAL5S29P5XEQBKI60XSXC.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/System/Library/Frameworks/CoreGraphics.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-E6GHSQ3QG2KG4WXKP9321HDIJ.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/OpenGLES-E0LZ3Z2VO29HPU9Z4F3F34H3G.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/System/Library/Frameworks/OpenGLES.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Metal-E3DA9CEI2D3L89Z5WFC9DT988.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/System/Library/Frameworks/Metal.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreVideo-2JZJ0MA0IFT4X52BXMZ8VB8XU.pcm \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/System/Library/Frameworks/CoreVideo.framework/Modules/module.modulemap

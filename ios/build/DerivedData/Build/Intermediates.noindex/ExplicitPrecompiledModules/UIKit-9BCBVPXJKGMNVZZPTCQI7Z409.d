@@ -1,0 +1,26 @@
+moduledependenciestarget: \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/SDKSettings.json \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Foundation-7SAID5GOIAN4HQL2XIYUP8D0L.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/usr/include/DarwinFoundation1.modulemap \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/CoreFoundation.framework/Modules/module.modulemap \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIUtilities-E4WW1S5X1RLQM9JA401YRF6Q7.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/SubFrameworks/UIUtilities.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreGraphics-AZBZXE2IQVDAKNZEPZ77PYBLN.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/CoreGraphics.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreText-71MULM1GRJ7VH3V69KLLCDDPX.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/CoreText.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreImage-3X035GSMJJCYN7OZSX3GXU1XK.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/CoreImage.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/QuartzCore-6Z8TZMXJE8CPK8AJUM6JUMGDH.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/QuartzCore.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreLocation-7XE9C0WMH6VZXGII0RNZF1OI2.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/CoreLocation.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/CoreMotion-804OX2EUL9A9V6RZE40KUECQG.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/CoreMotion.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/Symbols-13UHW8T605I9C8ZAOSIVGTHMV.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/Symbols.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/FileProvider-5EWCXG7M7QJQ9CZBIFDR8723W.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/FileProvider.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UserNotifications-BCMZ7V6IKNUD01E1SG8JA1Y9R.pcm \
+  /Applications/Xcode-beta.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.3.sdk/System/Library/Frameworks/UserNotifications.framework/Modules/module.modulemap

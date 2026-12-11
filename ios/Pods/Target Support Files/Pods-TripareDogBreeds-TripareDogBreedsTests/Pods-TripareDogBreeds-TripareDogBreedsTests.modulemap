@@ -1,0 +1,6 @@
+module Pods_TripareDogBreeds_TripareDogBreedsTests {
+  umbrella header "Pods-TripareDogBreeds-TripareDogBreedsTests-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,39 @@
+{
+  "" : {
+    "diagnostics" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/RNFlashList-primary.dia",
+    "emit-module-dependencies" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/RNFlashList-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/RNFlashList-primary-emit-module.dia",
+    "pch" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/RNFlashList-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/RNFlashList-primary.swiftdeps"
+  },
+  "/Users/ins1151/tripare-dog-breeds/node_modules/@shopify/flash-list/ios/Sources/AutoLayoutView.swift" : {
+    "const-values" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutView.swiftconstvalues",
+    "dependencies" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutView.d",
+    "diagnostics" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutView.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutView.o",
+    "llvm-bc" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutView.bc",
+    "object" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutView.o",
+    "swift-dependencies" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutView.swiftdeps",
+    "swiftmodule" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutView~partial.swiftmodule"
+  },
+  "/Users/ins1151/tripare-dog-breeds/node_modules/@shopify/flash-list/ios/Sources/AutoLayoutViewManager.swift" : {
+    "const-values" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutViewManager-addc187bb840b54127c769a7f81535a8.swiftconstvalues",
+    "dependencies" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutViewManager-addc187bb840b54127c769a7f81535a8.d",
+    "diagnostics" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutViewManager-addc187bb840b54127c769a7f81535a8.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutViewManager-addc187bb840b54127c769a7f81535a8.o",
+    "llvm-bc" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutViewManager-addc187bb840b54127c769a7f81535a8.bc",
+    "object" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutViewManager-addc187bb840b54127c769a7f81535a8.o",
+    "swift-dependencies" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutViewManager-addc187bb840b54127c769a7f81535a8.swiftdeps",
+    "swiftmodule" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/AutoLayoutViewManager-addc187bb840b54127c769a7f81535a8~partial.swiftmodule"
+  },
+  "/Users/ins1151/tripare-dog-breeds/node_modules/@shopify/flash-list/ios/Sources/CellContainerManager.swift" : {
+    "const-values" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/CellContainerManager-9b762ffe57469b389541ccad9724cf57.swiftconstvalues",
+    "dependencies" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/CellContainerManager-9b762ffe57469b389541ccad9724cf57.d",
+    "diagnostics" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/CellContainerManager-9b762ffe57469b389541ccad9724cf57.dia",
+    "index-unit-output-path" : "/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/CellContainerManager-9b762ffe57469b389541ccad9724cf57.o",
+    "llvm-bc" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/CellContainerManager-9b762ffe57469b389541ccad9724cf57.bc",
+    "object" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/CellContainerManager-9b762ffe57469b389541ccad9724cf57.o",
+    "swift-dependencies" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/CellContainerManager-9b762ffe57469b389541ccad9724cf57.swiftdeps",
+    "swiftmodule" : "/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/Pods.build/Debug-iphonesimulator/RNFlashList.build/Objects-normal/arm64/CellContainerManager-9b762ffe57469b389541ccad9724cf57~partial.swiftmodule"
+  }
+}

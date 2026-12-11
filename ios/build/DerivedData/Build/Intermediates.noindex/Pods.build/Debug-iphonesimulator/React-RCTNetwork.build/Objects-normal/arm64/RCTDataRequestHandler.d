@@ -1,0 +1,38 @@
+dependencies: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/SDKSettings.json \
+  /Users/ins1151/tripare-dog-breeds/node_modules/react-native/Libraries/Network/RCTDataRequestHandler.mm \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Target\ Support\ Files/React-RCTNetwork/React-RCTNetwork-prefix.pch \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTDataRequestHandler.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTInvalidating.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTURLRequestHandler.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeModule.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTDefines.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTInspectorDevServerHelper.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTPackagerConnection.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTJSThread.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/RCTDeprecation/RCTDeprecation.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBundleManager.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTURLRequestDelegate.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-NativeModulesApple/ReactCommon/RCTTurboModule.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridge.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeDelegate.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTJavaScriptLoader.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeModuleDecorator.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTFrameUpdate.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeConstants.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTConstants.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTModuleMethod.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeMethod.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTNullability.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-callinvoker/ReactCommon/CallInvoker.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-callinvoker/ReactCommon/SchedulerPriority.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/ReactCommon/ReactCommon/TurboModule.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-jsi/jsi/jsi.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-jsi/jsi/jsi-inl.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/ReactCommon/react/bridging/EventEmitter.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/ReactCommon/react/bridging/Function.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/ReactCommon/react/bridging/Base.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/ReactCommon/react/bridging/Convert.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/ReactCommon/react/bridging/CallbackWrapper.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/ReactCommon/react/bridging/LongLivedObject.h \
+  /Users/ins1151/tripare-dog-breeds/node_modules/react-native/Libraries/Network/RCTNetworkPlugins.h

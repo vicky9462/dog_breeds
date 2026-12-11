@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Products/Debug-iphonesimulator/TripareDogBreeds.app/TripareDogBreeds'
+relocations:     []
+...

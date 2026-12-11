@@ -1,0 +1,44 @@
+dependencies: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/SDKSettings.json \
+  /Users/ins1151/tripare-dog-breeds/node_modules/react-native-pager-view/ios/RCTOnPageScrollEvent.m \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Target\ Support\ Files/react-native-pager-view/react-native-pager-view-prefix.pch \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/UIKit-1YDPXIYXQB9EAEP6BIOA7HBM2.pcm \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/21/include/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/CoreGraphics.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/QuartzCore.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator.sdk/System/Library/Frameworks/UIKit.framework/Modules/module.modulemap \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/UIView+React.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTComponent.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTConvert.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTAnimationType.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBorderCurve.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBorderStyle.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTCursor.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTDefines.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTInspectorDevServerHelper.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTPackagerConnection.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTLog.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTAssert.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTUtils.h \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/_Builtin_tgmath-B9LLCFUCYJ2OJGMRID69DWGNL.pcm \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTPointerEvents.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTTextDecorationLineType.h \
+  /Users/ins1151/tripare-dog-breeds/ios/build/DerivedData/Build/Intermediates.noindex/ExplicitPrecompiledModules/yoga-BCE8DXJ1I2EO2J94AIPUWXURW.pcm \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/yoga/Yoga.modulemap \
+  /Users/ins1151/tripare-dog-breeds/node_modules/react-native-pager-view/ios/RCTOnPageScrollEvent.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTViewManager.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeModule.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTJSThread.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Private/RCTDeprecation/RCTDeprecation.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBundleManager.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTEventDispatcherProtocol.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridge.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeDelegate.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTJavaScriptLoader.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeModuleDecorator.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTFrameUpdate.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTInvalidating.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeConstants.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTConstants.h \
+  /Users/ins1151/tripare-dog-breeds/ios/Pods/Headers/Public/React-Core/React/RCTBridgeProxy.h
